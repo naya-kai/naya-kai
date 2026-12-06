@@ -16,7 +16,7 @@ Avnish Manraj
 
 ## Who is Naya Kai
 
-Naya Kai is the business name for my independent practice. I use it for sole-trader consulting. The name brings together two ideas that shape how I approach that work.
+Naya Kai is my independent consulting practice. The name brings together two ideas that shape how I approach that work.
 
 In Sanskrit, *Naya* can refer to method, judgement, direction and prudent conduct. For me, it represents careful reasoning: framing the problem properly, following the evidence and making decisions that can be explained.
 
@@ -74,11 +74,11 @@ I have more than twelve years of experience supporting federal and state governm
 | Sector | Experience |
 | :-- | :-- |
 | **Defence and national security** | Data strategy, information management, asset and programme reporting, and reporting tools built from the ground up. |
-| **Transport** | Data and analytics support for state transport agencies and major programmes, including customer, demand and travel-behaviour analytics. |
-| **Water** | Regulatory expenditure, capital-programme reporting, business intelligence and calculation tools for leakage, waste and carbon emissions. |
+| **Transport** | Data and analytics support for state transport agencies and major programmes, including customer movement analysis for travel demand management, executive slide packs and dashboards, and the merging of large mobility datasets into public transport and road network analysis. |
+| **Water** | Regulatory pricing submissions, capital and operating expenditure review, capital-programme reporting, business intelligence and reporting for water usage and demand, and calculation tools for leakage, waste and carbon emissions. |
 | **Energy and resources** | Digital transformation strategy and data-enabled delivery across renewable energy, electricity transmission, oil and gas, and mining. |
-| **Government** | Infrastructure and asset-portfolio visualisation for state government departments. |
-| **Healthcare** | Healthcare infrastructure, asset-register development, business-process improvement and CMMS implementation support. |
+| **Government** | Infrastructure and asset-portfolio visualisation, review, strategy and asset reporting for state government departments, to inform investment, capital planning and other government decisions. |
+| **Healthcare** | Healthcare infrastructure, asset-register development and data preparation for upload, business-process improvement for maintenance processes through workshops across hospitals, and CMMS implementation support. |
 
 ---
 
