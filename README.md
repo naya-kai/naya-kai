@@ -16,7 +16,7 @@ Avnish Manraj
 
 ## Who is Naya Kai
 
-Naya Kai is the business name for my independent practice. I use it for sole-trader consulting. The name brings together two ideas that shape how I approach that work.
+Naya Kai is my independent consulting practice. The name brings together two ideas that shape how I approach that work.
 
 In Sanskrit, *Naya* can refer to method, judgement, direction and prudent conduct. For me, it represents careful reasoning: framing the problem properly, following the evidence and making decisions that can be explained.
 
@@ -30,55 +30,35 @@ It is pronounced *NAY-ah KYE*.
 
 ## What I do
 
-I help asset-intensive organisations turn data and AI investments into usable decision-support systems and measurable progress.
+I am an independent IT consultant. I work across a wide range of asset-intensive organisations, helping them make the most of their IT investments and strategies.
 
-My work spans strategy through to delivery: framing the problem, sourcing and preparing data, designing the architecture, and building the pipelines, models and reporting that make it operational. I focus on solutions that are useful after the engagement ends, with clear ownership, auditable decisions and systems that client teams can operate and improve.
+Services include:
 
-I use short delivery cycles and apply Scrum where it improves outcomes. Governance is visible from the outset, documentation is lean and useful and deployment and handover are designed for long-term client ownership.
-
-| Focus area | What I bring |
-| :-- | :-- |
-| **Data and analytics platforms** | Lakehouse architecture, semantic modelling, data pipelines and reporting foundations designed for operational use. |
-| **Applied AI and LLM workflows** | Practical automation, retrieval-augmented patterns and responsible delivery guardrails. |
-| **Security, governance and assurance** | Data strategy, governance, security controls and evidence-led assurance. |
-| **Delivery and ways of working** | Pragmatic agile delivery, clear ownership, transparent status and a reliable delivery cadence. |
+- IT project and programme delivery
+- Strategy development
+- Solution architecture and development
+- Cyber resilience
+- Data analytics and data warehousing
+- Data visualisation
 
 ---
 
 ## Experience and platforms
 
-| Focus | Experience in practice | Platforms, tools and practices |
+| Service | In practice | Platforms, tools and practices |
 | :-- | :-- | :-- |
-| **Data platforms and engineering** | Lakehouse architecture, data pipelines and enterprise-system integration for operational data products. I focus on data quality, lineage, access and stewardship as prerequisites for trustworthy analytics and AI. | Microsoft Fabric, Databricks, Delta Lake, Azure, Python, SQL, PySpark, Polars, SAP, Maximo, ArcGIS |
-| **Data modelling and BI** | Semantic models, integrated data models and governed reporting for executive, programme and operational decision-making. | Power BI, DAX, TMDL, SQL, dimensional modelling, data quality controls |
-| **Solution architecture** | Cloud and data-platform architecture for regulated and asset-intensive environments, where security, operability and long-term ownership are considered from the outset. | Azure, architecture decision records, integration design, security-aware patterns, deployment design |
-| **Governance, assurance and AI readiness** | Data strategy, information lifecycle management, classification, access controls and delivery assurance. I treat data readiness, governance and clear accountability as foundations for responsible AI adoption. | Governance frameworks, data classification, role-based access controls, documentation, ISO 27001 readiness, risk and control design |
-| **Applied AI and LLM workflows** | Practical automation, engineering-drawing extraction, retrieval patterns and bounded agentic workflows. I assess use cases against data quality, security, privacy, evaluation, human oversight and operational risk before scaling. | Python, LLM APIs, retrieval-augmented generation, prompt and output evaluation, human-in-the-loop controls, audit logging |
+| **IT project and programme delivery** | Planning, coordination and delivery of IT projects and programmes, with clear ownership and a steady cadence. | Agile and hybrid delivery, Azure DevOps, GitHub |
+| **Strategy development** | IT strategy that sets priorities and turns investment into a practical path forward. | Strategy and roadmap development, options assessment, governance |
+| **Solution architecture and development** | Solution design and build, from architecture through to systems that can be handed over and maintained. | Azure, architecture decision records, integration design, secure-by-design |
+| **Cyber resilience** | Security built into the design, with clear controls for identity, access and recovery. | ISO 27001 readiness, identity and access management, risk and control design |
+| **Data analytics and data warehousing** | Data platforms and warehouses that give reporting and analysis a reliable foundation. | Microsoft Fabric, Databricks, Azure, Python, SQL |
+| **Data visualisation** | Dashboards and visual reporting that make information clear for the people who use it. | Power BI, Power Platform |
 
 ---
 
 ## Approach to AI
 
-AI and large language models are powerful tools, but they are not a substitute for sound data, clear accountability or good system design.
-
-I approach AI delivery as an engineering and governance problem as much as a capability opportunity. Before scaling a use case, I consider whether the underlying data is suitable, how sensitive information is protected, how outputs are evaluated, who remains accountable for decisions, and what controls are needed to operate the solution safely.
-
-My current work and learning include responsible AI, cybersecurity-aware delivery, data readiness for AI, retrieval-augmented generation and agentic workflows with defined scope, evaluation and human oversight.
-
----
-
-## Industry and sector experience
-
-I have more than twelve years of experience supporting federal and state government agencies and private-sector clients. Much of that work has been in asset-intensive and regulated environments, where data quality, safety obligations and external scrutiny materially affect delivery and decision-making.
-
-| Sector | Experience |
-| :-- | :-- |
-| **Defence and national security** | Data strategy, information management, asset and programme reporting, and reporting tools built from the ground up. |
-| **Transport** | Data and analytics support for state transport agencies and major programmes, including customer, demand and travel-behaviour analytics. |
-| **Water** | Regulatory expenditure, capital-programme reporting, business intelligence and calculation tools for leakage, waste and carbon emissions. |
-| **Energy and resources** | Digital transformation strategy and data-enabled delivery across renewable energy, electricity transmission, oil and gas, and mining. |
-| **Government** | Infrastructure and asset-portfolio visualisation for state government departments. |
-| **Healthcare** | Healthcare infrastructure, asset-register development, business-process improvement and CMMS implementation support. |
+AI is a useful tool within a system that already has an owner. It does not replace sound information, clear accountability or good system design. Where it is used, the scope stays defined, outputs are checked, and a person remains responsible for the decision.
 
 ---
 
