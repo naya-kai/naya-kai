@@ -45,23 +45,20 @@ Services include:
 
 ## Experience and platforms
 
-| Focus | Experience in practice | Platforms, tools and practices |
+| Service | In practice | Platforms, tools and practices |
 | :-- | :-- | :-- |
-| **Data platforms and engineering** | Lakehouse architecture, data pipelines and enterprise-system integration for operational data products. I focus on data quality, lineage, access and stewardship as prerequisites for trustworthy analytics and AI. | Microsoft Fabric, Databricks, Delta Lake, Azure, Python, SQL, PySpark, Polars, SAP, Maximo, ArcGIS |
-| **Data modelling and BI** | Semantic models, integrated data models and governed reporting for executive, programme and operational decision-making. | Power BI, DAX, TMDL, SQL, dimensional modelling, data quality controls |
-| **Solution architecture** | Cloud and data-platform architecture for regulated and asset-intensive environments, where security, operability and long-term ownership are considered from the outset. | Azure, architecture decision records, integration design, security-aware patterns, deployment design |
-| **Governance, assurance and AI readiness** | Data strategy, information lifecycle management, classification, access controls and delivery assurance. I treat data readiness, governance and clear accountability as foundations for responsible AI adoption. | Governance frameworks, data classification, role-based access controls, documentation, ISO 27001 readiness, risk and control design |
-| **Applied AI and LLM workflows** | Practical automation, engineering-drawing extraction, retrieval patterns and bounded agentic workflows. I assess use cases against data quality, security, privacy, evaluation, human oversight and operational risk before scaling. | Python, LLM APIs, retrieval-augmented generation, prompt and output evaluation, human-in-the-loop controls, audit logging |
+| **IT project and programme delivery** | Planning, coordination and delivery of IT projects and programmes, with clear ownership and a steady cadence. | Agile and hybrid delivery, Azure DevOps, GitHub |
+| **Strategy development** | IT strategy that sets priorities and turns investment into a practical path forward. | Strategy and roadmap development, options assessment, governance |
+| **Solution architecture and development** | Solution design and build, from architecture through to systems that can be handed over and maintained. | Azure, architecture decision records, integration design, secure-by-design |
+| **Cyber resilience** | Security built into the design, with clear controls for identity, access and recovery. | ISO 27001 readiness, identity and access management, risk and control design |
+| **Data analytics and data warehousing** | Data platforms and warehouses that give reporting and analysis a reliable foundation. | Microsoft Fabric, Databricks, Azure, Python, SQL |
+| **Data visualisation** | Dashboards and visual reporting that make information clear for the people who use it. | Power BI, Power Platform |
 
 ---
 
 ## Approach to AI
 
-AI and large language models are powerful tools, but they are not a substitute for sound data, clear accountability or good system design.
-
-I approach AI delivery as an engineering and governance problem as much as a capability opportunity. Before scaling a use case, I consider whether the underlying data is suitable, how sensitive information is protected, how outputs are evaluated, who remains accountable for decisions, and what controls are needed to operate the solution safely.
-
-My current work and learning include responsible AI, cybersecurity-aware delivery, data readiness for AI, retrieval-augmented generation and agentic workflows with defined scope, evaluation and human oversight.
+AI is a useful tool within a system that already has an owner. It does not replace sound information, clear accountability or good system design. Where it is used, the scope stays defined, outputs are checked, and a person remains responsible for the decision.
 
 ---
 
