@@ -94,4 +94,4 @@ Sanitised reference notes are indexed in [reference-architectures/README.md](ref
 
 ## Contact
 
-Email: `naya.kai@pm.me`
+GitHub: [github.com/naya-kai](https://github.com/naya-kai)
